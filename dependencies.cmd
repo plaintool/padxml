@@ -145,6 +145,9 @@ call :BuildComponent DarkMode darkmode main darkmode.lpk "" %DO_PULL% %DO_BUILD%
 :: Build Helpers
 call :BuildComponent Helpers helpers main helpers.lpk "" %DO_PULL% %DO_BUILD%
 
+:: Build Toolkit
+call :BuildComponent Toolkit toolkit main toolkit.lpk "" %DO_PULL% %DO_BUILD%
+
 echo.
 echo Dependencies OK
 exit /b 0

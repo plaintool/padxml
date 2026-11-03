@@ -73,6 +73,9 @@
     </RunParams>
     <RequiredPackages>
       <Item>
+        <PackageName Value="toolkit"/>
+      </Item>
+      <Item>
         <PackageName Value="helpers"/>
       </Item>
       <Item>
@@ -115,6 +118,7 @@
         <ComponentName Value="formAboutPadXml"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
+        <UnitName Value="FormAbout"/>
       </Unit>
       <Unit>
         <Filename Value="src\formdonate.pas"/>

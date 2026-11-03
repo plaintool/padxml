@@ -6,3 +6,7 @@
 	path = libs/darkmode
 	url = https://github.com/plainlib/darkmode.git
 	branch = main
+[submodule "libs/toolkit"]
+	path = libs/toolkit
+	url = https://github.com/plainlib/toolkit.git
+	branch = main
